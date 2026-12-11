@@ -136,7 +136,7 @@ python3 --version
 Create a venv with your chosen interpreter. Example:
 
 ```bash
-python3.10 -m venv .venv
+python3.14 -m venv .venv
 ```
 
 Activate it:
@@ -173,7 +173,7 @@ python fft_image_explorer.py ~/git/beads/beads-photo-1.jpg
 ### 1. Install prerequisites
 
 - Install VS Code
-- Install Python 3.10+ (python.org installer or Homebrew)
+- Install Python 3.11+ (python.org installer or Homebrew)
 - Install these VS Code extensions:
   - Python
   - GitHub Copilot
